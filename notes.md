@@ -94,8 +94,9 @@
             - Quadrant Academy (Free)
 
 # Day 4 
-1. Multi Agent Workflow 
-2. Promptfoo
-3. LangFuse
-4. OpenClaw 
+    1. Multi Agent Workflow 
+    2. Promptfoo
+    3. LangFuse
+    4. OpenClaw 
+
 
