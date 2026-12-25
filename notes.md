@@ -51,10 +51,10 @@
     "
     ```
 [ Workflow Submition[Submition]](# workflow-submition)
-    3. Github Repo 
-    4. Github Pages - Blog 
-    5. Github Pages - Portfolio 
-    6. N8N courses 
+3. Github Repo 
+4. Github Pages - Blog 
+5. Github Pages - Portfolio 
+6. N8N courses 
 7. [ N8N Free Deployment [ Using N8N for Free ]] (# free-n9n-workflow) 
 
 ## Tasks 
